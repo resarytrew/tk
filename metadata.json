@@ -1,0 +1,6 @@
+{
+  "name": "Техкарта AI",
+  "description": "Интеллектуальная платформа когнитивного партнёрства для поэтапного проектирования персонифицированных технологических карт уроков по ФГОС с экспортом в Word.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
